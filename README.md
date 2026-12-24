@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 45 次提交 · **千界花园 J3 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-leakcheck/commits/main) · **千界花园 J3 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 AI 识别主张最常见的自欺是**数据泄露**：train/test 精确或近重复、背景偏差。本工具把泄露检查做成主张准入的前置门：发现泄露 ⇒ 主张在数据层面判未通过，精度本身作废。
 
@@ -48,7 +48,7 @@ python3 tools/leakcheck.py --train tools/_train.csv --test tools/_test.csv --tex
 
 | 项目 | 关系 |
 |---|---|
-| [garden-gatekeeper](https://github.com/yimeng2026/garden-gatekeeper) | 五维验收前置门 |
-| [garden-forecast-null](https://github.com/yimeng2026/garden-forecast-null) | 预测基线前置门 |
+| [garden-gatekeeper](https://github.com/YIMENGLAOSHI/garden-gatekeeper) | 五维验收前置门 |
+| [garden-forecast-null](https://github.com/YIMENGLAOSHI/garden-forecast-null) | 预测基线前置门 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
